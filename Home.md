@@ -5,5 +5,8 @@
 ## Activity #1, II semester 2020
 **Profesor: Isaac Ramírez Herrera**
 
-**Student: Miguel Mesén Molina / 2019227371**
+**Students:**
 
+**Miguel Mesén Molina / 2019227371**
+
+**Gabriel Solano Coronado / 2019033687**
